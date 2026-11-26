@@ -2,7 +2,7 @@
 
 Collection of Solutions to various HackerRank Problems.
 
-**60 solutions** across **2 languages**.
+**61 solutions** across **2 languages**.
 
 ## C++ (17)
 
@@ -24,13 +24,14 @@ Collection of Solutions to various HackerRank Problems.
 - [StringStream](<submissions/StringStream.cpp>) — [HackerRank](<https://www.hackerrank.com/challenges/c-tutorial-stringstream>)
 - [Variable Sized Arrays](<submissions/Variable Sized Arrays.cpp>) — [HackerRank](<https://www.hackerrank.com/challenges/variable-sized-arrays>)
 
-## Python (43)
+## Python (44)
 
 - [Arithmetic Operators](<submissions/Arithmetic Operators.py>) — [HackerRank](<https://www.hackerrank.com/challenges/python-arithmetic-operators>)
 - [Array Mathematics](<submissions/Array Mathematics.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-array-mathematics>)
 - [Arrays](<submissions/Arrays.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-arrays>)
 - [Concatenate](<submissions/Concatenate.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-concatenate>)
 - [Dot and Cross](<submissions/Dot and Cross.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-dot-and-cross>)
+- [Find a string](<submissions/Find a string.py>) — [HackerRank](<https://www.hackerrank.com/challenges/find-a-string>)
 - [Find the Runner-Up Score!  ](<submissions/Find the Runner-Up Score!  .py>) — [HackerRank](<https://www.hackerrank.com/challenges/find-second-maximum-number-in-a-list>)
 - [Finding the percentage](<submissions/Finding the percentage.py>) — [HackerRank](<https://www.hackerrank.com/challenges/finding-the-percentage>)
 - [Floor, Ceil and Rint](<submissions/Floor, Ceil and Rint.py>) — [HackerRank](<https://www.hackerrank.com/challenges/floor-ceil-and-rint>)
