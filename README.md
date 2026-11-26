@@ -2,7 +2,7 @@
 
 Collection of Solutions to various HackerRank Problems.
 
-**59 solutions** across **2 languages**.
+**60 solutions** across **2 languages**.
 
 ## C++ (17)
 
@@ -24,7 +24,7 @@ Collection of Solutions to various HackerRank Problems.
 - [StringStream](<submissions/StringStream.cpp>) — [HackerRank](<https://www.hackerrank.com/challenges/c-tutorial-stringstream>)
 - [Variable Sized Arrays](<submissions/Variable Sized Arrays.cpp>) — [HackerRank](<https://www.hackerrank.com/challenges/variable-sized-arrays>)
 
-## Python (42)
+## Python (43)
 
 - [Arithmetic Operators](<submissions/Arithmetic Operators.py>) — [HackerRank](<https://www.hackerrank.com/challenges/python-arithmetic-operators>)
 - [Array Mathematics](<submissions/Array Mathematics.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-array-mathematics>)
@@ -41,6 +41,7 @@ Collection of Solutions to various HackerRank Problems.
 - [Loops](<submissions/Loops.py>) — [HackerRank](<https://www.hackerrank.com/challenges/python-loops>)
 - [Mean, Var, and Std](<submissions/Mean, Var, and Std.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-mean-var-and-std>)
 - [Min and Max](<submissions/Min and Max.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-min-and-max>)
+- [Mutations](<submissions/Mutations.py>) — [HackerRank](<https://www.hackerrank.com/challenges/python-mutations>)
 - [Nested Lists](<submissions/Nested Lists.py>) — [HackerRank](<https://www.hackerrank.com/challenges/nested-list>)
 - [Polynomials](<submissions/Polynomials.py>) — [HackerRank](<https://www.hackerrank.com/challenges/np-polynomials>)
 - [Print Function](<submissions/Print Function.py>) — [HackerRank](<https://www.hackerrank.com/challenges/python-print>)
